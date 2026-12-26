@@ -21,7 +21,7 @@ The long-term intention is to release the project as open source once it reaches
 
 | Version | Channel |
 |---------|---------|
-| [v0.12.2-legacy](../../releases/tag/v0.12.2-legacy)
+| [v0.12.2-legacy](../../releases/tag/v0.12.2-legacy) | Stable |
 | [v0.12.1-legacy.1](../../releases/tag/v0.12.1-legacy.1) | Stable |
 | [v0.12.1-ssl.1](../../releases/tag/v0.10.0-ssl.1) | Stable |
 | [v0.10.0-ssl.rc11](../../releases/tag/v0.10.0-ssl.rc11) | Release Candidate |
